@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(255, 217, 194);
+}
+main {
+    display: flex;
+    gap: 20px;
+}
+
+.get-posts-form, .get-posts-comments-form, .get-posts-comments-users-form {
+    background-color: rgb(193, 197, 253);
+    border-radius: 20px;
+    height: 150px min-content;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+h2{
+    margin-top: 0;
+}
+
+.result {
+    background-color: rgb(127, 210, 235);
+    border-radius: 20px;
+    height: 150px min-content;
+    width: 200px min-content;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    display: none;
+}
+
+.result.show {
+    display: block;
+}
