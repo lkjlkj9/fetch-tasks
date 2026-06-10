@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" type="module" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <header><h1>fetch</h1></header>
+   
+    <main>
+        <form class="get-posts-form">
+            <h2>Вернуть несколько постов</h2>
+            <p>
+            <label for="get-post">Желаемое количество:</label>
+            <input id="get-post" type="number" value="10">
+            </p>
+            <button type="submit">Жмав!</button>
+        </form>
+
+        <form class="get-posts-comments-form">
+            <h2>Вернуть несколько постов с комментариями</h2>
+            <p>
+            <label for="get-post-comments">Желаемое количество:</label>
+            <input id="get-posts-comments" type="number" value="10">
+            </p>
+            <button type="submit">Жмав!</button>
+        </form>
+
+        <form class="get-posts-comments-users-form">
+            <h2>Вернуть несколько постов с комментариями и юзерами</h2>
+            <p>
+            <label for="get-post-comments-users">Желаемое количество:</label>
+            <input id="get-posts-comments-users" type="number" value="10">
+            </p>
+            <button type="submit">Жмав!</button>
+        </form>
+        <div class="result"></div>
+    </main>
+</body>
+</html>
